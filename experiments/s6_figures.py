@@ -14,7 +14,7 @@ W = 6.85                                   # full text width, inches
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8.5,
                      "legend.fontsize": 8, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "axes.spines.top": False,
                      "axes.spines.right": False, "axes.titlelocation": "left", "legend.frameon": False,
-                     "savefig.dpi": 300, "savefig.bbox": "tight", "axes.linewidth": 0.7})
+                     "savefig.dpi": 600, "pdf.fonttype": 42, "savefig.bbox": "tight", "axes.linewidth": 0.7})
 CH = {"jpeg": "Recompression", "messenger": "Messaging-style", "social": "Social-style", "envelope": "All three (envelope)",
       "repost": "Repeated reposting"}
 METHOD = {"average": ("Average-based", "o", "#8a8a8a"), "simulate": ("Simulate and check", "s", "#b5651d"),
@@ -25,6 +25,7 @@ METHOD = {"average": ("Average-based", "o", "#8a8a8a"), "simulate": ("Simulate a
 def save(fig, name):
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / f"{name}.png")
+    fig.savefig(OUT / f"{name}.pdf")       # vector copy for the journal
     plt.close(fig)
 
 

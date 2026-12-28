@@ -97,3 +97,7 @@ Details and departures from the plan are in `PLATFORM_TEST_PROTOCOL.md`; the rec
 - Certificates hold for images and channels like those used for calibration.
 
 The ImageNet sample images are for research use and are downloaded by the script, not included here.
+
+## Licence
+
+MIT, see `LICENSE`. The licence covers the code and the trained models, not the photographs, which keep their own licences.
