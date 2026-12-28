@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-28",
+ "platform": "WhatsApp Web, default quality (HD shown but not available)",
+ "jpeg_quality": 92,
+ "subsampling": "4:2:0",
+ "images": [
+  {
+   "file": "large_1.png",
+   "sent": [
+    1200,
+    675
+   ],
+   "received": [
+    1200,
+    675
+   ]
+  },
+  {
+   "file": "large_2.png",
+   "sent": [
+    1600,
+    901
+   ],
+   "received": [
+    1600,
+    901
+   ]
+  },
+  {
+   "file": "large_3.png",
+   "sent": [
+    2048,
+    1152
+   ],
+   "received": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "large_4.png",
+   "sent": [
+    2560,
+    1920
+   ],
+   "received": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "large_5.png",
+   "sent": [
+    3200,
+    2400
+   ],
+   "received": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "exact_reproduction": {
+  "method": "Pillow JPEG, quality 92, 4:2:0, decoded and compared pixel by pixel",
+  "test1": {
+   "files": 194,
+   "distinct": 194,
+   "identical": 194,
+   "max_abs_diff": 0
+  },
+  "test2": {
+   "files": 200,
+   "distinct": 199,
+   "identical": 200,
+   "max_abs_diff": 0
+  },
+  "unresized_large": {
+   "files": 2,
+   "identical": 2
+  }
+ }
+}

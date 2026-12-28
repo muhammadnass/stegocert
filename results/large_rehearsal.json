@@ -1,0 +1,17 @@
+{
+ "note": "Rehearsal on this set before any upload. Not used for calibration.",
+ "chrome_low_1600_q92": {
+  "sent": 150,
+  "lost": 0,
+  "symbol_error": 0.0174
+ },
+ "declared_family": {
+  "sent": 150,
+  "lost": 14,
+  "ci95": [
+   0.052,
+   0.1516
+  ],
+  "symbol_error": 0.0293
+ }
+}

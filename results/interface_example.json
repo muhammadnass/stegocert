@@ -1,0 +1,13 @@
+{
+ "image": "BSDS500 (data/bsds_256.npy index 15)",
+ "message": "Meet at 10:30",
+ "passphrase": "demo key",
+ "channel": "messenger",
+ "certified_bytes": 16,
+ "kind": "strict",
+ "target": "envelope",
+ "alpha": 0.1,
+ "sent": 400,
+ "lost": 36,
+ "note": "Sent and revealed through the web application interface. The three transmissions made for the screenshots: lost, lost, recovered."
+}

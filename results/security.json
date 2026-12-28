@@ -1,0 +1,42 @@
+{
+ "n_train": 400,
+ "n_test": 200,
+ "rows": [
+  {
+   "codec": "neural",
+   "psnr_db": 42.0,
+   "srm_auc": 0.989425,
+   "cnn_auc": 0.999725
+  },
+  {
+   "codec": "neural",
+   "psnr_db": 46.0,
+   "srm_auc": 0.979225,
+   "cnn_auc": 0.9974500000000001
+  },
+  {
+   "codec": "neural",
+   "psnr_db": 50.0,
+   "srm_auc": 0.95435,
+   "cnn_auc": 0.993425
+  },
+  {
+   "codec": "qim",
+   "psnr_db": 42.0,
+   "srm_auc": 0.973,
+   "cnn_auc": 0.915625
+  },
+  {
+   "codec": "qim",
+   "psnr_db": 46.0,
+   "srm_auc": 0.9425,
+   "cnn_auc": 0.90825
+  },
+  {
+   "codec": "qim",
+   "psnr_db": 50.0,
+   "srm_auc": 0.8904749999999999,
+   "cnn_auc": 0.8302499999999999
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "photos": 150,
+ "sent": 150,
+ "files_received": 150,
+ "received": 150,
+ "lost": 1,
+ "ci95": [
+  0.00016877114310994754,
+  0.03658316774058025
+ ],
+ "mean_bytes": 1980.48,
+ "symbol_error": 0.017260432053030447,
+ "lost_files": [
+  "big_002.jpg"
+ ],
+ "not_received": [],
+ "received_long_side": [
+  1600
+ ],
+ "chrome_comparison": {
+  "compared": 150,
+  "identical": 0,
+  "median_psnr": 46.58575465576319,
+  "min_psnr": 42.141082197875505
+ },
+ "platform": "WhatsApp Web, default quality",
+ "date": "2026-12-28",
+ "jpeg_quality": 92,
+ "subsampling": "4:2:0",
+ "channel": "large",
+ "lost_detail": {
+  "file": "big_002.jpg",
+  "wrong_bits": 5,
+  "bits": 16016,
+  "score": 0.266,
+  "threshold": 0.3
+ }
+}

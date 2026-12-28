@@ -1,0 +1,158 @@
+{
+ "phase1": {
+  "steps": 9000,
+  "log": [
+   {
+    "step": 500,
+    "loss": 0.0983,
+    "raw_ber": 0.0809,
+    "seconds": 92
+   },
+   {
+    "step": 1000,
+    "loss": 0.0687,
+    "raw_ber": 0.0483,
+    "seconds": 183
+   },
+   {
+    "step": 1500,
+    "loss": 0.062,
+    "raw_ber": 0.0952,
+    "seconds": 286
+   },
+   {
+    "step": 2000,
+    "loss": 0.2836,
+    "raw_ber": 0.1143,
+    "seconds": 384
+   },
+   {
+    "step": 2500,
+    "loss": 0.0939,
+    "raw_ber": 0.0742,
+    "seconds": 481
+   },
+   {
+    "step": 3000,
+    "loss": 0.5856,
+    "raw_ber": 0.092,
+    "seconds": 580
+   },
+   {
+    "step": 3500,
+    "loss": 0.0551,
+    "raw_ber": 0.0685,
+    "seconds": 661
+   },
+   {
+    "step": 4000,
+    "loss": 0.1439,
+    "raw_ber": 0.0687,
+    "seconds": 751
+   },
+   {
+    "step": 4500,
+    "loss": 0.0433,
+    "raw_ber": 0.0682,
+    "seconds": 839
+   },
+   {
+    "step": 5000,
+    "loss": 0.1573,
+    "raw_ber": 0.0697,
+    "seconds": 926
+   },
+   {
+    "step": 5500,
+    "loss": 0.0196,
+    "raw_ber": 0.0602,
+    "seconds": 1011
+   },
+   {
+    "step": 6000,
+    "loss": 0.3192,
+    "raw_ber": 0.0523,
+    "seconds": 1243
+   },
+   {
+    "step": 6500,
+    "loss": 0.0282,
+    "raw_ber": 0.0342,
+    "seconds": 1317
+   },
+   {
+    "step": 7000,
+    "loss": 0.0489,
+    "raw_ber": 0.0487,
+    "seconds": 1390
+   },
+   {
+    "step": 7500,
+    "loss": 0.0155,
+    "raw_ber": 0.0398,
+    "seconds": 1463
+   },
+   {
+    "step": 8000,
+    "loss": 0.0492,
+    "raw_ber": 0.0527,
+    "seconds": 1534
+   },
+   {
+    "step": 8500,
+    "loss": 0.0848,
+    "raw_ber": 0.0365,
+    "seconds": 1607
+   },
+   {
+    "step": 9000,
+    "loss": 0.0109,
+    "raw_ber": 0.0458,
+    "seconds": 1679
+   }
+  ]
+ },
+ "parameters": 954433,
+ "images": 450,
+ "phase2": {
+  "steps": 3000,
+  "log": [
+   {
+    "step": 500,
+    "loss": 0.526,
+    "raw_ber": 0.1162,
+    "seconds": 73
+   },
+   {
+    "step": 1000,
+    "loss": 0.1842,
+    "raw_ber": 0.0905,
+    "seconds": 146
+   },
+   {
+    "step": 1500,
+    "loss": 0.6398,
+    "raw_ber": 0.0992,
+    "seconds": 220
+   },
+   {
+    "step": 2000,
+    "loss": 0.1223,
+    "raw_ber": 0.1059,
+    "seconds": 292
+   },
+   {
+    "step": 2500,
+    "loss": 0.1293,
+    "raw_ber": 0.098,
+    "seconds": 363
+   },
+   {
+    "step": 3000,
+    "loss": 0.0716,
+    "raw_ber": 0.0829,
+    "seconds": 435
+   }
+  ]
+ }
+}

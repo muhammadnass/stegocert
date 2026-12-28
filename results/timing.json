@@ -1,0 +1,8 @@
+{
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "cores": 2,
+ "peak_memory_mb": 732,
+ "model_mb": 3.8,
+ "messenger": 0.635,
+ "envelope": 1.71
+}

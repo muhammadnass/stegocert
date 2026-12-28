@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Setup (once)", "type": "shell", "command": "bash setup.sh", "problemMatcher": []},
+    {"label": "Start app", "type": "shell", "command": "bash start_app.sh", "problemMatcher": []},
+    {"label": "Rebuild results and manuscript", "type": "shell", "command": "bash run_all.sh results", "problemMatcher": []},
+    {"label": "Full reproduction (hours)", "type": "shell", "command": "bash run_all.sh", "problemMatcher": []},
+    {"label": "Tests", "type": "shell", "command": ".venv/bin/python -m pytest -q", "group": {"kind": "test", "isDefault": true}, "problemMatcher": []}
+  ]
+}

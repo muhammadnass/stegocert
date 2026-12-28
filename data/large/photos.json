@@ -1,0 +1,8205 @@
+[
+{
+"id": 9,
+"package": "xubuntu-community-wallpapers-jammy",
+"path": "usr/share/xfce4/backdrops/Kanchanjunga_Peaks_by_Pushkar_Deshpande.jpg",
+"original": [
+6000,
+4000
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 11,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Narrow_Forest_Passage_by_Roman_Vizer.jpg",
+"original": [
+3840,
+5771
+],
+"size": [
+2048,
+1344
+]
+},
+{
+"id": 12,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_markus-spiske.jpg",
+"original": [
+5760,
+3840
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 14,
+"package": "lomiri-wallpapers-20.04",
+"path": "usr/share/backgrounds/Kleiber_by_Lukas_Baubkus.jpg",
+"original": [
+6028,
+3391
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 17,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_taylor-williams.jpg",
+"original": [
+6000,
+3368
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 18,
+"package": "ubuntu-wallpapers-oracular",
+"path": "usr/share/backgrounds/Oriole_by_Julian_Tomasini.jpg",
+"original": [
+5184,
+3888
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 19,
+"package": "xubuntu-community-wallpapers-jammy",
+"path": "usr/share/xfce4/backdrops/Dolomites_by_Felix_Hartlieb.jpg",
+"original": [
+5472,
+3648
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 21,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_robin-worrall.jpg",
+"original": [
+5184,
+3456
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 22,
+"package": "lubuntu-artwork",
+"path": "usr/share/lubuntu/wallpapers/2004-city-sky.jpg",
+"original": [
+5184,
+3456
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 24,
+"package": "lubuntu-artwork",
+"path": "usr/share/lubuntu/wallpapers/2104-leaves.png",
+"original": [
+5184,
+3456
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 26,
+"package": "ubuntu-wallpapers-questing",
+"path": "usr/share/backgrounds/Flash_and_Thunder_by_Julian_Tomasini.jpg",
+"original": [
+4860,
+3648
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 35,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/seeding_by_Clements_Engelhardt.jpg",
+"original": [
+5312,
+2988
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 36,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_alexandre-van-thuan.jpg",
+"original": [
+4553,
+3419
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 37,
+"package": "ubuntu-wallpapers-hirsute",
+"path": "usr/share/backgrounds/Hippopotamus_Swimming_Photo_by_Francesco_Ungaro.jpg",
+"original": [
+5052,
+3065
+],
+"size": [
+1216,
+2048
+]
+},
+{
+"id": 58,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/Volna/contents/images/5120x2880.jpg",
+"original": [
+5120,
+2880
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 59,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_aaron-burden-1.jpg",
+"original": [
+4356,
+3083
+],
+"size": [
+1440,
+2048
+]
+},
+{
+"id": 60,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/Dragonfly_by_Bolly.jpg",
+"original": [
+4224,
+3168
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 62,
+"package": "kubuntu-wallpapers",
+"path": "usr/share/wallpapers/Gregorio_005.png",
+"original": [
+4080,
+3072
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 63,
+"package": "ubuntu-wallpapers-oracular",
+"path": "usr/share/backgrounds/Sunset_by_Gabriele_Fontana.jpg",
+"original": [
+4080,
+3072
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 64,
+"package": "ubuntucinnamon-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntucinnamon/impish/Lake_by_ChromeL.jpg",
+"original": [
+3840,
+3250
+],
+"size": [
+1728,
+2048
+]
+},
+{
+"id": 65,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_agence-olloweb.jpg",
+"original": [
+4288,
+2848
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 66,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_gautam-arora.jpg",
+"original": [
+4032,
+3024
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 67,
+"package": "kubuntu-wallpapers",
+"path": "usr/share/wallpapers/Gregorio_004.png",
+"original": [
+4032,
+3024
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 68,
+"package": "xubuntu-community-wallpapers-jammy",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Dagat.jpg",
+"original": [
+4032,
+3024
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 69,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_ryan-wallace.jpg",
+"original": [
+4272,
+2848
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 70,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/sunset_by_Aitzol_Berasategi.jpg",
+"original": [
+4272,
+2848
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 72,
+"package": "budgie-wallpapers-noble",
+"path": "usr/share/backgrounds/budgie/lighthouse_by_sigi_sagi.jpg",
+"original": [
+3840,
+3133
+],
+"size": [
+1664,
+2048
+]
+},
+{
+"id": 73,
+"package": "budgie-wallpapers-noble",
+"path": "usr/share/backgrounds/budgie/ocean_by_sigi_sagi.jpg",
+"original": [
+3840,
+3133
+],
+"size": [
+1664,
+2048
+]
+},
+{
+"id": 74,
+"package": "budgie-wallpapers-noble",
+"path": "usr/share/backgrounds/budgie/road_by_sigi_sagi.jpg",
+"original": [
+3840,
+3133
+],
+"size": [
+1664,
+2048
+]
+},
+{
+"id": 75,
+"package": "ubuntu-mate-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntu-mate-impish/hans-jurgen-mager-indri.jpg",
+"original": [
+4206,
+2804
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 76,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/abstract_lights_by_matthias_ripp.jpg",
+"original": [
+3840,
+3045
+],
+"size": [
+1600,
+2048
+]
+},
+{
+"id": 78,
+"package": "lubuntu-artwork",
+"path": "usr/share/lubuntu/wallpapers/2404-numbat.png",
+"original": [
+4000,
+2896
+],
+"size": [
+1472,
+2048
+]
+},
+{
+"id": 80,
+"package": "ubuntucinnamon-wallpapers-oracular",
+"path": "usr/share/backgrounds/ubuntucinnamon/oracular/Herman_Gulch_Trailhead_by_Aaron_Honeycutt.jpg",
+"original": [
+3840,
+2891
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 81,
+"package": "ubuntucinnamon-wallpapers-oracular",
+"path": "usr/share/backgrounds/ubuntucinnamon/oracular/Mount_Sniktau_by_Aaron_Honeycutt.jpeg",
+"original": [
+3840,
+2890
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 82,
+"package": "ubuntucinnamon-wallpapers-questing",
+"path": "usr/share/backgrounds/ubuntucinnamon/questing/Beautiful_Nature_by_Erikku_Sato.jpg",
+"original": [
+3840,
+2883
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 83,
+"package": "ubuntucinnamon-wallpapers-plucky",
+"path": "usr/share/backgrounds/ubuntucinnamon/plucky/Aurora_Borealis_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2882
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 84,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/knowledge-1052010cosmic.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 85,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/camera_and_spectacles_by_bino_storyteller.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 86,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/coffee_on_bench_by_mikesh_kaos.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 87,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/three_skydivers_by_didier_baertschiger.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 88,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/trakking-by-pitchanok.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 89,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/this_is_us_by_alan_levine.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 90,
+"package": "budgie-wallpapers-kinetic",
+"path": "usr/share/backgrounds/budgie/mirror_walk_by_georgie_pauwels.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 91,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/playground_by_michael_johnson.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 92,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/speeding_train_by_xander_jara.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 93,
+"package": "ubuntu-wallpapers-focal",
+"path": "usr/share/backgrounds/joshua-coleman-something-yellow.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 94,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Fountain_at_Washington_Sq_Pk_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 95,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Freedom_Tower_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 96,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Garden_Passage_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 97,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Night_Iceglow_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 98,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Oculus_Plaza_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 99,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Oculus_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 100,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Outer_Oculus_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 101,
+"package": "ubuntucinnamon-wallpapers-groovy",
+"path": "usr/share/backgrounds/ubuntucinnamon/groovy/Road_In_The_Winter_by_echra_pod.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 102,
+"package": "ubuntucinnamon-wallpapers-groovy",
+"path": "usr/share/backgrounds/ubuntucinnamon/groovy/Sunrise_Over_The_Adirondacks_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 103,
+"package": "ubuntucinnamon-wallpapers-groovy",
+"path": "usr/share/backgrounds/ubuntucinnamon/groovy/Sunset_On_Huddle_Bay_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 105,
+"package": "ubuntucinnamon-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntucinnamon/impish/Myrtle_Beach_Hotel_Sunset_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 106,
+"package": "ubuntucinnamon-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntucinnamon/impish/Park_Days_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 107,
+"package": "ubuntucinnamon-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntucinnamon/impish/Pond_Sunset_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 108,
+"package": "ubuntucinnamon-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntucinnamon/impish/Signature_Seagull_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 111,
+"package": "ubuntucinnamon-wallpapers-lunar",
+"path": "usr/share/backgrounds/ubuntucinnamon/lunar/Waterfall_Pond_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 112,
+"package": "ubuntucinnamon-wallpapers-oracular",
+"path": "usr/share/backgrounds/ubuntucinnamon/oracular/Lake_Hopatcong_by_Joshua_Peisach.jpeg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 113,
+"package": "ubuntucinnamon-wallpapers-oracular",
+"path": "usr/share/backgrounds/ubuntucinnamon/oracular/Quiet_Lake_by_Joshua_Peisach.jpeg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 114,
+"package": "ubuntucinnamon-wallpapers-oracular",
+"path": "usr/share/backgrounds/ubuntucinnamon/oracular/Small_Channel_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 115,
+"package": "ubuntucinnamon-wallpapers-questing",
+"path": "usr/share/backgrounds/ubuntucinnamon/questing/Side_Road_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2880
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 117,
+"package": "ubuntucinnamon-wallpapers-kinetic",
+"path": "usr/share/backgrounds/ubuntucinnamon/kinetic/National_Mall_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2879
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 118,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/4th_Of_July_Spectacular_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2877
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 119,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Bushes_By_The_Ocean_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2877
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 120,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Golden_Rocks_Of_Magic_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2877
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 122,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/NYC_Skyline_Over_The_Hudson_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2877
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 123,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Sculpture_Of_Bones_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2877
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 126,
+"package": "budgie-wallpapers-noble",
+"path": "usr/share/backgrounds/budgie/mountain_by_sigi_sagi.jpg",
+"original": [
+3840,
+2820
+],
+"size": [
+1504,
+2048
+]
+},
+{
+"id": 127,
+"package": "budgie-wallpapers-kinetic",
+"path": "usr/share/backgrounds/budgie/train_trip_by_georgie_pauwels.jpg",
+"original": [
+3840,
+2802
+],
+"size": [
+1472,
+2048
+]
+},
+{
+"id": 128,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/ordinary-road.jpg",
+"original": [
+4085,
+2616
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 129,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/Bridge_by_Sander_Klootwijk.jpg",
+"original": [
+4352,
+2448
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 130,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_debby-hudson.jpg",
+"original": [
+4000,
+2649
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 137,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/walk-to-the-gate-by-peter-heeling.jpg",
+"original": [
+3840,
+2627
+],
+"size": [
+1376,
+2048
+]
+},
+{
+"id": 139,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/bird-3158784cosmic.jpg",
+"original": [
+3840,
+2623
+],
+"size": [
+1376,
+2048
+]
+},
+{
+"id": 140,
+"package": "lubuntu-artwork",
+"path": "usr/share/lubuntu/wallpapers/2210-kudu-photo.png",
+"original": [
+3872,
+2592
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 141,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Espaciolandia_by_Nando_uy.jpg",
+"original": [
+3840,
+2596
+],
+"size": [
+1376,
+2048
+]
+},
+{
+"id": 142,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/message-in-a-bottle-3437294cosmic.jpg",
+"original": [
+3840,
+2587
+],
+"size": [
+1376,
+2048
+]
+},
+{
+"id": 143,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/trekking_by_aatlas.jpg",
+"original": [
+3840,
+2571
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 144,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/eglise-saint-honorat-by-peter-heeling.jpg",
+"original": [
+3840,
+2570
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 145,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Half_Dome_at_Yosemite_National_Park_by_Carlos_Echenique.jpg",
+"original": [
+3840,
+2567
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 146,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/light_bulb_by_kari_shea.jpg",
+"original": [
+3840,
+2566
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 147,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/darksky_by_bryant_stiven_salazar_aguirre.jpg",
+"original": [
+3840,
+2565
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 149,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/green-tea-2356770cosmic.jpg",
+"original": [
+3840,
+2563
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 151,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/drop-of-water-by-rudy-van-der-veen.jpg",
+"original": [
+3840,
+2563
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 152,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/woman_pauses_at_foot_of_waterfall_by_daria_lisovtsova.jpg",
+"original": [
+3840,
+2563
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 153,
+"package": "budgie-wallpapers-xenial",
+"path": "usr/share/backgrounds/budgie/sleeping_beauty_by_jordan-whitt.jpg",
+"original": [
+3840,
+2563
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 155,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/fish-3062034cosmic.jpg",
+"original": [
+3840,
+2561
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 156,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/bike_wheel_by_michal_kulesza.jpg",
+"original": [
+3840,
+2561
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 157,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/clear_water_rocks_by_brodie_vissers.jpg",
+"original": [
+3840,
+2561
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 158,
+"package": "budgie-wallpapers-kinetic",
+"path": "usr/share/backgrounds/budgie/outdoor-mineral-pool_by_brodie_vissers.jpg",
+"original": [
+3840,
+2561
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 159,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/sand_by_andre_at_s_xavier.jpg",
+"original": [
+3840,
+2561
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 160,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/blue-periwinkle.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 161,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/casa-mila.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 164,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/tea-gardens.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 165,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/beacon_of_hope_james_pond.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 167,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/green_spikey_thing_by_gill_santos.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 168,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/stray_dog_by_radu_galan.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 170,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/wintermas_lights_by_radu_galan.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 171,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/bench_at_the_american_museum_of_natural_history_by_james_pond.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 172,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/bike_spoke_by_aniruddha_kibey.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 173,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/captain_jack_the_cat_by_james_pond.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 174,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/common_kingfisher_by_sudhir_reddy.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 176,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/pink_bee_flower_by_gil_santos.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 177,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/coffee-802057cosmic.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 178,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/gift-548290cosmic.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 180,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/mattress-2489615cosmic.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 182,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/quignone_the_cat_by_thomas_jarrand.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 183,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/standing_by_waterfall_by_jared_erondu.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 184,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/espresso_in_small_cup_by_brodie_vissers.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 185,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/explore_by_andrew_neel.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 186,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/peaking_sun_in_lake_by_eberhard_grossgasteiger.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 187,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/rough_water_by_ryan_mcgilchrist.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 188,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/sun_through_trees_by_annie_spratt.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 190,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/bicycle_bell-by-joanna-m.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 191,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/harmonica-by-joanna-m.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 192,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/input-section-from-music-equipment-by-carmelo-muscat.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 193,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/selfie-hikers-on-cobblestone-hill-by-brodie-vissers.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 194,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/cat_on_back_by_bastian_greshake_tzovaras.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 196,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/himalayan_salt_on_a_spoon_by_karolina_grabowska.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 197,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/living_room_brick_wall_by_brodie_vissers.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 198,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/sea_coast_by_pasquale_vitiello.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 199,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/alley-antique_by_brett_sayles.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 200,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/city-lights-in-darkness_by_matthew_henry.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 202,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/iso-republic-tiny-floral-bokeh_by_birch_landing_home.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 203,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/one-way_by_ryan_mcguire.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 204,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/starry-night_by_adrian_pelletier.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 205,
+"package": "budgie-wallpapers-kinetic",
+"path": "usr/share/backgrounds/budgie/people-walk-on-bright-beach_by_brodie_vissers.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 206,
+"package": "budgie-wallpapers-kinetic",
+"path": "usr/share/backgrounds/budgie/sports_5_6_by_matt_moloney.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 209,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/coconut-on-the-beach_by_jakub_kapusnak.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 210,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/ladder-to-the-clouds_by_brodie_vissers.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 211,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/salt-in-a-glass-container_by_karolina_grabowska.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 212,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/stardust_by_angela_c.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 213,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/warrior_door_handle_by_mattias_andersson.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 215,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/antigue_building_marko_tabak.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 216,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/architecture_infrastructures_by_tim_allen.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 217,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/coffee_latte_by_matt_hoffman.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 218,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/old_airplane_by_travis_soule.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 219,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/origami_by_bruno_glatsch.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 220,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/rusty_old_by_jim_oreilly.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 221,
+"package": "budgie-wallpapers-mantic",
+"path": "usr/share/backgrounds/budgie/wood_wooden_by_alex_klopcic.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 223,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/fence_by_joanna_foto.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 224,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/isorepublic-coffee-cake-cafe_by_hanny_naibaho.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 225,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/skateboard_by_tabea.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 226,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/sleeping_lion_by_yu_chan_chen.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 227,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/witch_holding_a_glass_of_wine_by_joanna_foto.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 228,
+"package": "budgie-wallpapers-xenial",
+"path": "usr/share/backgrounds/budgie/beauty_of_mandarins_by_erwan_hesry.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 229,
+"package": "budgie-wallpapers-xenial",
+"path": "usr/share/backgrounds/budgie/before_the_storm_by_matt_hoffman.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 230,
+"package": "budgie-wallpapers-xenial",
+"path": "usr/share/backgrounds/budgie/foggy_mountain_ridge_by_rosan_harmens.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 231,
+"package": "budgie-wallpapers-xenial",
+"path": "usr/share/backgrounds/budgie/sundown_beach_by_quino_al.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 232,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/busy_peals_by_sigi_sagi.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 233,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/clarity_by_sigi_sagi.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 234,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/cobweb_by_sigi_sagi.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 235,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/dream_by_sigi_sagi.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 236,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/net_by_sigi_sagi.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 237,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/simplicity_by_paul_van_de_velde.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 238,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/wald_by_sigi_sagi.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 239,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/impossibly_tall_bridge.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 241,
+"package": "ubuntu-gnome-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntu-gnome/pexels-flower.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 242,
+"package": "ubuntu-wallpapers-focal",
+"path": "usr/share/backgrounds/brad-huchteman-stone-mountain.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 243,
+"package": "ubuntu-wallpapers-focal",
+"path": "usr/share/backgrounds/matt-mcnulty-nyc-2nd-ave.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 244,
+"package": "ubuntu-wallpapers-focal",
+"path": "usr/share/backgrounds/ryan-stone-skykomish-river.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 246,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Forest_by_Moritz_Reisinger.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 247,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Mushrooms_3_by_moritzmhmk.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 248,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Brick_Wall_by_Roman_Vizer.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 250,
+"package": "ubuntucinnamon-wallpapers-hirsute",
+"path": "usr/share/backgrounds/ubuntucinnamon/hirsute/Purple_Flowers_by_Gaetano_Cessati.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 251,
+"package": "ubuntucinnamon-wallpapers-impish",
+"path": "usr/share/backgrounds/ubuntucinnamon/impish/Circle_Of_Life_by_Samuel_Ryklin.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 253,
+"package": "xubuntu-community-wallpapers-bionic",
+"path": "usr/share/xfce4/backdrops/soren_krarup_olesen__east_harbour_sunrise__4k.jpg",
+"original": [
+3840,
+2560
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 256,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/Wine_by_Jakkub_Mede.jpg",
+"original": [
+2560,
+3837
+],
+"size": [
+2048,
+1344
+]
+},
+{
+"id": 257,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/dog_by_bay_by_matthias_ripp.jpg",
+"original": [
+3840,
+2557
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 258,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/cute_puppy_by_rudy_van_der_veen.jpg",
+"original": [
+3840,
+2556
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 259,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/beach_by_siddharth_arya.jpg",
+"original": [
+3840,
+2556
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 260,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/tarmac_by_siddharth_arya.jpg",
+"original": [
+3840,
+2556
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 261,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/blossom_by_monika_murren.jpg",
+"original": [
+3840,
+2555
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 262,
+"package": "budgie-wallpapers-kinetic",
+"path": "usr/share/backgrounds/budgie/forest_road_by_monika_murren.jpg",
+"original": [
+3840,
+2555
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 263,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Cinnamon_by_Roman_Vizer.jpg",
+"original": [
+3840,
+2555
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 264,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Ukraine_Forest_by_Roman_Vizer.jpg",
+"original": [
+3840,
+2555
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 265,
+"package": "budgie-wallpapers-hirsute",
+"path": "usr/share/backgrounds/budgie/bulb_by_jonathan_petersson.jpg",
+"original": [
+3840,
+2553
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 267,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Castle_by_Roman_Vizer.jpg",
+"original": [
+3840,
+2553
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 268,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/City_Skyview_by_Roman_Vizer.jpg",
+"original": [
+3840,
+2553
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 270,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Holiday_City_by_Roman_Vizer.jpg",
+"original": [
+3840,
+2553
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 272,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/window_in_window_by_stefan_serena.jpg",
+"original": [
+3840,
+2552
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 273,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/tyre_swing_by_scott_webb.jpg",
+"original": [
+3840,
+2550
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 274,
+"package": "budgie-wallpapers-groovy",
+"path": "usr/share/backgrounds/budgie/left-behind-cocktail-after-the-night-by-raffael-herrmann.jpg",
+"original": [
+3840,
+2550
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 275,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/snow_cabin_entrance_by_anton_strogonoff.jpg",
+"original": [
+3840,
+2544
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 277,
+"package": "ubuntu-gnome-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntu-gnome/pexels-fruit.jpg",
+"original": [
+3840,
+2543
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 278,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/donald_spotlight_by_peter_heeling.jpg",
+"original": [
+3840,
+2533
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 280,
+"package": "budgie-wallpapers-disco",
+"path": "usr/share/backgrounds/budgie/aquamarine_droplet_by_peter_heeling.jpg",
+"original": [
+3840,
+2505
+],
+"size": [
+1312,
+2048
+]
+},
+{
+"id": 281,
+"package": "budgie-wallpapers-yakkety",
+"path": "usr/share/backgrounds/budgie/cloudy_hills_by_the5heepdev.jpg",
+"original": [
+4000,
+2400
+],
+"size": [
+1216,
+2048
+]
+},
+{
+"id": 282,
+"package": "budgie-wallpapers-impish",
+"path": "usr/share/backgrounds/budgie/sparkle-magic_by_bryant_stiven_salazar_aguirre.jpg",
+"original": [
+3840,
+2462
+],
+"size": [
+1312,
+2048
+]
+},
+{
+"id": 301,
+"package": "ubuntu-wallpapers-groovy",
+"path": "usr/share/backgrounds/Silver_Back_Gorilla_by_Mike_Arney.jpg",
+"original": [
+4096,
+2304
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 309,
+"package": "ubuntu-wallpapers-groovy",
+"path": "usr/share/backgrounds/Landscape_Photography_Of_Mountains_by_Simon_Berger.jpg",
+"original": [
+4088,
+2304
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 310,
+"package": "kubuntu-wallpapers",
+"path": "usr/share/wallpapers/Gregorio_002.png",
+"original": [
+4080,
+2296
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 312,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/cyclist_and_coast_trees_by_jeena_paradies.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 314,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/all_with_wheels_by_aabhas_lall.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 316,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/blue-surface_by_gurjus_bhasin.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 317,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/boat-on-the-beach_by_william_beckwith.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 318,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/delicate_by_juan_cabello.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 319,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/lonely_tree_by_aabhas_lall.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 320,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/mountain-lake_by_william_beckwith.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 321,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/pebbles_by_gurjus_bhasin.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 322,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/pink_bridge_light_by_aabhas_lall.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 323,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/sunlight_on_the_pages_of_an_open_book_by_rahul_pandit.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 324,
+"package": "budgie-wallpapers-focal",
+"path": "usr/share/backgrounds/budgie/wood_construction_by_stephen.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 325,
+"package": "budgie-wallpapers-zesty",
+"path": "usr/share/backgrounds/budgie/feathers_by_andre_tr.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 327,
+"package": "ubuntu-gnome-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntu-gnome/sky-desktop.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 329,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Moss_inflorescence_by_carmelo75.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 332,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/Flora_by_Marek_Koteluk.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 333,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/Icy_Grass_by_Raymond_Lavoie.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 336,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/The_Land_of_Edonias_by_\u0393\u03b9\u03c9\u03c1\u03b3\u03bf\u03c2_\u0391\u03c1\u03b3\u03c5\u03c1\u03bf\u03c0\u03bf\u03c5\u03bb\u03bf\u03c2.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 337,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/clock_by_Bernhard_Hanakam.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 339,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Candy_by_Bernhard_Hanakam.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 341,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Purple_Daisy_by_Maria_Scotto.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 342,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Road_to_Nowhere_by_Matt_Bailey.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 343,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Some_Light_Reading_by_Brandilyn_Carpenter.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 349,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/a_world_of_ice_and_snow.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 351,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/blue_sky_and_sea.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 353,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/easy3.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 354,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/glittering-water.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 355,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/grassy.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 356,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/half-the-sky.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 360,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/nature.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 361,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/ocean.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 367,
+"package": "ubuntukylin-wallpapers-bionic",
+"path": "usr/share/backgrounds/winter_fairy_tales.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 368,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/a_spot_in_dalian_development_zone.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 370,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/cole_flowers.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 371,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/dusk.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 373,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/intimacy.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 377,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/light_in_the_night.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 379,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/on_the_grassland.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 381,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/summer.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 384,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/the_sea_in_the_morning.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 389,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/clear_day_after_the_snow.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 391,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/dalian_tianmen_mountain_scenic_area.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 392,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/holiday_night.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 393,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/morning_dew.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 394,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/mountain_stream.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 395,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/rapeseed_blossom.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 396,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/rest.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 400,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/township_road.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 401,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/tulip1904.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 402,
+"package": "ubuntukylin-wallpapers-disco",
+"path": "usr/share/backgrounds/twilight_in_the_north_of_xinjiang.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 406,
+"package": "ubuntukylin-wallpapers-eoan",
+"path": "usr/share/backgrounds/cornice.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 411,
+"package": "ubuntukylin-wallpapers-eoan",
+"path": "usr/share/backgrounds/green-divine-bridge.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 412,
+"package": "ubuntukylin-wallpapers-eoan",
+"path": "usr/share/backgrounds/green-moss.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 415,
+"package": "ubuntukylin-wallpapers-eoan",
+"path": "usr/share/backgrounds/night-in-jinzhou-bay.jpg",
+"original": [
+3840,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 423,
+"package": "lubuntu-artwork",
+"path": "usr/share/lubuntu/wallpapers/2004-city-bridge.jpg",
+"original": [
+3835,
+2397
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 424,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/bercuit_driveway_by_guy_renard.jpg",
+"original": [
+3800,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 425,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/pointy_red_by_guy_renard.jpg",
+"original": [
+3800,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 426,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/flatcycle_by_guy_renard.jpg",
+"original": [
+3800,
+2400
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 427,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Alien_wing_by_Ralph_Cr\u00fctzen.jpg",
+"original": [
+3804,
+2378
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 428,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/DSC3907_by_Todor_Velichkov.jpg",
+"original": [
+3804,
+2378
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 429,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/passion_flower_by_Irene_Gr.jpg",
+"original": [
+3840,
+2320
+],
+"size": [
+1216,
+2048
+]
+},
+{
+"id": 431,
+"package": "budgie-wallpapers-xenial",
+"path": "usr/share/backgrounds/budgie/silent_sunrise_in_the_rainforest_by_eric_li.jpg",
+"original": [
+3968,
+2232
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 432,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Yala_mountain_by_Geza_Radics.jpg",
+"original": [
+3687,
+2400
+],
+"size": [
+1312,
+2048
+]
+},
+{
+"id": 436,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/Cielo_estrellado_by_Eduardo_Diez_Vi\u00f1uela.jpg",
+"original": [
+3653,
+2400
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 440,
+"package": "ubuntukylin-wallpapers-eoan",
+"path": "usr/share/backgrounds/sea-and-sky1910.jpg",
+"original": [
+3640,
+2400
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 448,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Classic_Guitar_Detail_by_Sten_J\u00f8rgen_Pettersen.jpg",
+"original": [
+3605,
+2400
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 450,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/IMG_7632_by_Jobin_Babu.jpg",
+"original": [
+3600,
+2400
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 451,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Harbour_Bridge_from_The_Rocks_by_Joshua_Lowe.jpg",
+"original": [
+3840,
+2249
+],
+"size": [
+1184,
+2048
+]
+},
+{
+"id": 453,
+"package": "ubuntucinnamon-wallpapers-lunar",
+"path": "usr/share/backgrounds/ubuntucinnamon/lunar/Cheonjiyeon_Waterfall_by_Joshua_Park.jpg",
+"original": [
+3840,
+2192
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 454,
+"package": "ubuntu-wallpapers-jammy",
+"path": "usr/share/backgrounds/Mirror_by_Uday_Nakade.jpg",
+"original": [
+3866,
+2175
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 455,
+"package": "ubuntu-mate-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntu-mate-xenial/beach-vibes.jpg",
+"original": [
+3864,
+2174
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 456,
+"package": "budgie-wallpapers-cosmic",
+"path": "usr/share/backgrounds/budgie/skyscraper-3094696cosmic.jpg",
+"original": [
+3840,
+2187
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 457,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Wanaka_Tree_by_Stephane_Pakula.jpg",
+"original": [
+3804,
+2203
+],
+"size": [
+1184,
+2048
+]
+},
+{
+"id": 458,
+"package": "ubuntu-wallpapers-hirsute",
+"path": "usr/share/backgrounds/Macro_Shot_of_Black_Animal_by_Gene_Taylor.jpg",
+"original": [
+3411,
+2443
+],
+"size": [
+1440,
+2048
+]
+},
+{
+"id": 460,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Milky_Way_before_the_dawn_by_Tomas_Sobek.jpg",
+"original": [
+3856,
+2160
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 463,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/a_day_on_beach_by_relja_trdenic.jpg",
+"original": [
+3840,
+2162
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 464,
+"package": "ubuntucinnamon-wallpapers-mantic",
+"path": "usr/share/backgrounds/ubuntucinnamon/mantic/Niagara_Falls_by_Joshua_Park.jpg",
+"original": [
+3840,
+2162
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 466,
+"package": "ubuntucinnamon-wallpapers-kinetic",
+"path": "usr/share/backgrounds/ubuntucinnamon/kinetic/Schnectady_Amphitheatre_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2161
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 467,
+"package": "ubuntu-wallpapers-noble",
+"path": "usr/share/backgrounds/Fuji_san_by_amaral.png",
+"original": [
+3841,
+2160
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 468,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/abstract-spiral.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 469,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/beacon-street-sunset.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 471,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/lake-sherburne.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 472,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/oakland-zoo-otters.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 474,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/perched-osprey.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 475,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/roman-colosseum.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 476,
+"package": "budgie-backgrounds",
+"path": "usr/share/backgrounds/budgie/singaporean-cityscape.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 479,
+"package": "budgie-wallpapers-eoan",
+"path": "usr/share/backgrounds/budgie/manuscript_by_phan_minh_cuong.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 480,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/beach_by_sigisagi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 481,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/blue_sea_and_clouds_by_marxpresso.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 482,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/coffee_by_sigisagi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 483,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/cut_tree_by_jacob.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 484,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/daisies_by_jacob.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 485,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/fence_by_jacob.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 486,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/fern_by_sigisagi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 487,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/in_the_woods_by_gregor.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 488,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/ladybug_by_gregor.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 489,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/mills_by_sigisagi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 490,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/spray_flower_by_bakpaul.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 491,
+"package": "budgie-wallpapers-jammy",
+"path": "usr/share/backgrounds/budgie/stones_in_lake_and_blue_mountains_by_sigisagi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 492,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/beachrock_by_jacob_vlijm.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 494,
+"package": "budgie-wallpapers-lunar",
+"path": "usr/share/backgrounds/budgie/oldshutters_by_jacob_vlijm.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 496,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/lighthouse_texel_by_jacob_vlijm.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 497,
+"package": "kubuntu-wallpapers",
+"path": "usr/share/wallpapers/Gregorio_001.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 498,
+"package": "kubuntu-wallpapers",
+"path": "usr/share/wallpapers/Gregorio_003.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 518,
+"package": "ubuntu-gnome-wallpapers-utopic",
+"path": "usr/share/backgrounds/ubuntu-gnome/heaven_by_philippe_thiers.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 520,
+"package": "ubuntu-gnome-wallpapers-utopic",
+"path": "usr/share/backgrounds/ubuntu-gnome/kronach_leuchtet_2014_by_brian_fox.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 522,
+"package": "ubuntu-gnome-wallpapers-utopic",
+"path": "usr/share/backgrounds/ubuntu-gnome/little_ball_of_fur_by_rebecca_wientzek.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 524,
+"package": "ubuntu-gnome-wallpapers-utopic",
+"path": "usr/share/backgrounds/ubuntu-gnome/roundtrip_by_giovano.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 526,
+"package": "ubuntu-gnome-wallpapers-utopic",
+"path": "usr/share/backgrounds/ubuntu-gnome/wood_by_thomas_vandenkerckhove.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 527,
+"package": "ubuntu-gnome-wallpapers-utopic",
+"path": "usr/share/backgrounds/ubuntu-gnome/xwood_by_mickey_shnaiderman.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 533,
+"package": "ubuntu-mate-wallpapers-hirsute",
+"path": "usr/share/backgrounds/ubuntu-mate-hirsute/joe-were-unsplash-hippo.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 555,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/More_Kamikochi_by_mendhak.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 556,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Voss_by_fortuneblues.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 557,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Black_sand_beach_by_Mads_Rosendahl.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 560,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Morning_by_Bernhard_Hanakam.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 561,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Tapiola_Espoo_Cultural_Center_by_Agostino_Faedda.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 562,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Ubuntu_Party_de_Paris_by_Marcos_Costales.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 564,
+"package": "ubuntu-wallpapers-disco",
+"path": "usr/share/backgrounds/Cramond_Island_by_Keanu_Kerr.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 567,
+"package": "ubuntu-wallpapers-disco",
+"path": "usr/share/backgrounds/Staniel_Cay_by_Joseph_Bylund.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 569,
+"package": "ubuntu-wallpapers-disco",
+"path": "usr/share/backgrounds/Water_of_Leith_by_Keanu_Kerr.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 570,
+"package": "ubuntu-wallpapers-eoan",
+"path": "usr/share/backgrounds/Beijling_park_burial_path_by_Mattias_Andersson.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 573,
+"package": "ubuntu-wallpapers-eoan",
+"path": "usr/share/backgrounds/Frozen_sunset_on_the_lake_by_Manuel_Arslanyan.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 574,
+"package": "ubuntu-wallpapers-eoan",
+"path": "usr/share/backgrounds/Origin_of_nature_by_Julian_Tomasini.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 575,
+"package": "ubuntu-wallpapers-eoan",
+"path": "usr/share/backgrounds/Sky_Sparkles_by_Joe_Thompson.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 576,
+"package": "ubuntu-wallpapers-eoan",
+"path": "usr/share/backgrounds/Stargazing_by_Marcel_K\u00e4chele.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 579,
+"package": "ubuntu-wallpapers-impish",
+"path": "usr/share/backgrounds/Milky_Way_by_Paulo_Jos\u00e9_Oliveira_Amaro.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 580,
+"package": "ubuntu-wallpapers-impish",
+"path": "usr/share/backgrounds/Way_by_Kacper_\u015alusarczyk.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 581,
+"package": "ubuntu-wallpapers-jammy",
+"path": "usr/share/backgrounds/Blue_flower_by_Elena_Stravoravdi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 582,
+"package": "ubuntu-wallpapers-jammy",
+"path": "usr/share/backgrounds/Cherry_Tree_in_Lakones_by_elenastravoravdi.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 583,
+"package": "ubuntu-wallpapers-jammy",
+"path": "usr/share/backgrounds/DSC2943_by_kcpru.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 588,
+"package": "ubuntu-wallpapers-jammy",
+"path": "usr/share/backgrounds/ubuntu2_by_arman1992.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 589,
+"package": "ubuntu-wallpapers-jammy",
+"path": "usr/share/backgrounds/ubuntu_by_arman1992.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 591,
+"package": "ubuntu-wallpapers-kinetic",
+"path": "usr/share/backgrounds/Obersee_by_Uday_Nakade.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 594,
+"package": "ubuntu-wallpapers-kinetic",
+"path": "usr/share/backgrounds/Sunset_Over_Lake_Lugano_by_Alexey_Kulik.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 601,
+"package": "ubuntu-wallpapers-lunar",
+"path": "usr/share/backgrounds/Copper_Mountain_by_Eduardo_Battaglia.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 607,
+"package": "ubuntu-wallpapers-lunar",
+"path": "usr/share/backgrounds/Startrail_by_Hajime_Mizuno.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 608,
+"package": "ubuntu-wallpapers-lunar",
+"path": "usr/share/backgrounds/Warm_Filament_by_Eduardo_Battaglia.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 613,
+"package": "ubuntu-wallpapers-mantic",
+"path": "usr/share/backgrounds/Haukelivegen_norway_by_madsrh.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 615,
+"package": "ubuntu-wallpapers-mantic",
+"path": "usr/share/backgrounds/Milkyway_by_mizuno_as.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 621,
+"package": "ubuntu-wallpapers-noble",
+"path": "usr/share/backgrounds/Clouds_by_Tibor_Mokanszki.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 624,
+"package": "ubuntu-wallpapers-noble",
+"path": "usr/share/backgrounds/Northan_lights_by_mizuno.webp",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 632,
+"package": "ubuntu-wallpapers-plucky",
+"path": "usr/share/backgrounds/Autumn_by_mendhak.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 633,
+"package": "ubuntu-wallpapers-plucky",
+"path": "usr/share/backgrounds/Northern_lights_by_matthieugo.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 647,
+"package": "ubuntu-wallpapers-questing",
+"path": "usr/share/backgrounds/The_Web_by_nkhdiscovery.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 649,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/A_star_has_fallen_by_Juan_Pablo_Lauriente.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 650,
+"package": "ubuntu-wallpapers-zesty",
+"path": "usr/share/backgrounds/Seebr\u00fccke_Graal-M\u00fcritz_by_Oliver_hb.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 651,
+"package": "ubuntucinnamon-wallpapers-eoan",
+"path": "usr/share/backgrounds/ubuntucinnamon/eoan/Santorini_Bliss_by_Jordan_Waddon.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 653,
+"package": "ubuntucinnamon-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntucinnamon/focal/Snowy_Abyss_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 656,
+"package": "ubuntucinnamon-wallpapers-jammy",
+"path": "usr/share/backgrounds/ubuntucinnamon/jammy/Fall_Foliage_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 657,
+"package": "ubuntucinnamon-wallpapers-jammy",
+"path": "usr/share/backgrounds/ubuntucinnamon/jammy/Icy_Walkway_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 660,
+"package": "ubuntucinnamon-wallpapers-jammy",
+"path": "usr/share/backgrounds/ubuntucinnamon/jammy/Water_Fountain_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 661,
+"package": "ubuntucinnamon-wallpapers-kinetic",
+"path": "usr/share/backgrounds/ubuntucinnamon/kinetic/Chuncheon-si-Gangwon-do_Golf_Course_by_Joshua_Park.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 663,
+"package": "ubuntucinnamon-wallpapers-kinetic",
+"path": "usr/share/backgrounds/ubuntucinnamon/kinetic/Million_Dollar_Beach_View_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 664,
+"package": "ubuntucinnamon-wallpapers-kinetic",
+"path": "usr/share/backgrounds/ubuntucinnamon/kinetic/Suamgol_Village_by_Joshua_Park.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 669,
+"package": "ubuntucinnamon-wallpapers-mantic",
+"path": "usr/share/backgrounds/ubuntucinnamon/mantic/Manhattan_Bridge_by_Joshua_Park.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 670,
+"package": "ubuntucinnamon-wallpapers-mantic",
+"path": "usr/share/backgrounds/ubuntucinnamon/mantic/Statue_of_Liberty_by_Joshua_Park.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 677,
+"package": "ubuntucinnamon-wallpapers-questing",
+"path": "usr/share/backgrounds/ubuntucinnamon/questing/The_Big_Apple_by_Joshua_Peisach.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 682,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/bridgecity.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 683,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/bridgecity2.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 684,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/flamingos.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 686,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/house.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 687,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/look.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 688,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/mountain-range.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 689,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/mountain.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 690,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/mountain2.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 692,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/sea.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 694,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/snowy-mountains.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 695,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/still-life.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 696,
+"package": "ubuntukylin-wallpapers-groovy",
+"path": "usr/share/backgrounds/sunf.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 701,
+"package": "ubuntustudio-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntustudio/2004_city-kacperslusarczyk.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 703,
+"package": "ubuntustudio-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntustudio/2004_frosty-prairie-fadedgreenpeace.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 704,
+"package": "ubuntustudio-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntustudio/2004_sea-kacperslusarczyk.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 705,
+"package": "ubuntustudio-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntustudio/2004_sky-kacperslusarczyk.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 710,
+"package": "ubuntustudio-wallpapers-noble",
+"path": "usr/share/backgrounds/ubuntustudio/2404_BanaueCMSW.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 711,
+"package": "ubuntustudio-wallpapers-noble",
+"path": "usr/share/backgrounds/ubuntustudio/2404_Brauneck_Sunrise.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 713,
+"package": "ubuntustudio-wallpapers-noble",
+"path": "usr/share/backgrounds/ubuntustudio/2404_bee2.png",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 715,
+"package": "xubuntu-community-wallpapers-bionic",
+"path": "usr/share/xfce4/backdrops/jeff_morgan__stub_stewart_iridium_flare__4k.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 717,
+"package": "xubuntu-community-wallpapers-bionic",
+"path": "usr/share/xfce4/backdrops/sarah_muenz__winter_wonderland__4k.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 718,
+"package": "xubuntu-community-wallpapers-bionic",
+"path": "usr/share/xfce4/backdrops/sylvester_b__unnamed__4k.jpg",
+"original": [
+3840,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 719,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Carriage_Return_by_mendhak.jpg",
+"original": [
+3839,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 724,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Image_of_Mount_Parnassus_by_simosx.jpg",
+"original": [
+3837,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 725,
+"package": "ubuntu-wallpapers-cosmic",
+"path": "usr/share/backgrounds/Spring_Flowers_by_MK4-MI01.jpg",
+"original": [
+3837,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 726,
+"package": "ubuntu-wallpapers-disco",
+"path": "usr/share/backgrounds/Capucijnengang_by_Artem_Kavalerov.jpg",
+"original": [
+3836,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 727,
+"package": "ubuntu-wallpapers-disco",
+"path": "usr/share/backgrounds/Tennis_ball_by_Artem_Kavalerov.jpg",
+"original": [
+3836,
+2160
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 728,
+"package": "budgie-wallpapers-plucky",
+"path": "usr/share/backgrounds/budgie/sitdown_by_jacob_vlijm.jpg",
+"original": [
+3840,
+2156
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 729,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Haukland_Beach_view_by_Michele_Agostini.jpg",
+"original": [
+3804,
+2116
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 730,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/picosdeeuropa_by_Aitzol_Berasategi.jpg",
+"original": [
+3264,
+2448
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 731,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_ramakant-sharda.jpg",
+"original": [
+3450,
+2300
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 732,
+"package": "xubuntu-community-wallpapers-jammy",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Mathias_Huber.jpg",
+"original": [
+3440,
+2293
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 735,
+"package": "ubuntu-wallpapers-yakkety",
+"path": "usr/share/backgrounds/larung_gar_by_night_by_Geza_Radics.jpg",
+"original": [
+3167,
+2400
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 736,
+"package": "ubuntucinnamon-wallpapers-kinetic",
+"path": "usr/share/backgrounds/ubuntucinnamon/kinetic/Blue_as_Infinity_by_Harshad_Joshi.jpg",
+"original": [
+3840,
+1959
+],
+"size": [
+1024,
+2048
+]
+},
+{
+"id": 737,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Bee_on_lavender_by_Martin.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 739,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Lily_of_the_Valley_by_Robert_Slotte.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 740,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Cath\u00e9drale_Marie-Rheine-du-Monde_by_Thierry_Pon.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 741,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Crocus_Wallpaper_by_Roy_Tanck.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 743,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Halifax_Sunset_by_Vlad_Drobinin.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 744,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/On_top_of_the_Rubihorn_by_Matthias_Niess.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 745,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Ross_Jones_Rockpool_(Sydney)_by_Chris_Carignan.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 747,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Wall_with_door_on_Gozo_by_Matthias_Niess.jpg",
+"original": [
+3456,
+2160
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 750,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/El_Haouaria_by_Nusi_Nusi.jpg",
+"original": [
+3245,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 751,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Grand_Canyon_North_Rim_by_Rihards_Vilks.jpg",
+"original": [
+3243,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 752,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Green_Island_by_Radu_Galan.jpg",
+"original": [
+3240,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 753,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Planking_is_going_against_the_grain_by_mendhak.jpg",
+"original": [
+3240,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 754,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Manhattan_Sunset_by_Giacomo_Ferroni.jpg",
+"original": [
+3240,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 755,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Raindrops_On_The_Table_by_Alex_Fazit.jpg",
+"original": [
+3240,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 756,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Bloom_by_Victor_Madru.jpg",
+"original": [
+3236,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 758,
+"package": "ubuntu-wallpapers-bionic",
+"path": "usr/share/backgrounds/Spices_in_Athens_by_Makis_Chourdakis.jpg",
+"original": [
+3227,
+2160
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 759,
+"package": "edubuntu-wallpapers",
+"path": "usr/share/backgrounds/edubuntu-23.04_nic-rosenau.jpg",
+"original": [
+3517,
+1977
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 760,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/12cordas_by_gill_santos.jpg",
+"original": [
+3493,
+1965
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 763,
+"package": "ubuntu-wallpapers-disco",
+"path": "usr/share/backgrounds/On_the_harbour_by_V\u00edctor_Fern\u00e1ndez_Rico.jpg",
+"original": [
+3456,
+1944
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 767,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/aitzgorri_by_Aitzol_Berasategi.jpg",
+"original": [
+3088,
+2056
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 768,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/friends_by_Aitzol_Berasategi.jpg",
+"original": [
+2056,
+3088
+],
+"size": [
+2048,
+1344
+]
+},
+{
+"id": 769,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/life_by_Aitzol_Berasategi.jpg",
+"original": [
+3088,
+2056
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 770,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/sky-and-sands.jpg",
+"original": [
+3328,
+1872
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 774,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Lighthouse_at_sunrise_by_Frenchie_Smalls.jpg",
+"original": [
+2880,
+2160
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 778,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/Dans_ma_bulle_by_Christophe_Weibel.jpg",
+"original": [
+3000,
+2003
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 779,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/i-roam-i-enjoy.jpg",
+"original": [
+3264,
+1840
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 780,
+"package": "budgie-wallpapers-artful",
+"path": "usr/share/backgrounds/budgie/hipster_by_gill_santos.jpg",
+"original": [
+2816,
+2120
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 782,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/warmth-and-sands.jpg",
+"original": [
+3200,
+1800
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 783,
+"package": "ubuntukylin-wallpapers-eoan",
+"path": "usr/share/backgrounds/green-cluster.jpg",
+"original": [
+2880,
+1800
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 784,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/Green_Plant_by_Simon_Schlegl.jpg",
+"original": [
+3035,
+1707
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 785,
+"package": "budgie-wallpapers-bionic",
+"path": "usr/share/backgrounds/budgie/bhimtal_by_anniruddha_kibey.jpg",
+"original": [
+2800,
+1837
+],
+"size": [
+1312,
+2048
+]
+},
+{
+"id": 787,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-alameda.jpg",
+"original": [
+2560,
+1920
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 790,
+"package": "xubuntu-community-wallpapers-focal",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Anna_Ceccarelli.jpg",
+"original": [
+2560,
+1920
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 792,
+"package": "ubuntu-mate-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntu-mate-xenial/honey-island.jpg",
+"original": [
+2947,
+1622
+],
+"size": [
+1120,
+2048
+]
+},
+{
+"id": 795,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/rule-of-attraction.jpg",
+"original": [
+2797,
+1646
+],
+"size": [
+1184,
+2048
+]
+},
+{
+"id": 796,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/Sunny_Autumn_by_Joel_Heaps.jpg",
+"original": [
+2842,
+1600
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 799,
+"package": "lomiri-wallpapers-16.04",
+"path": "usr/share/backgrounds/Picture_0B_by_freespace.jpg",
+"original": [
+2572,
+1740
+],
+"size": [
+1376,
+2048
+]
+},
+{
+"id": 800,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/Frozen_by_fernando_garcila_redondo.jpg",
+"original": [
+2560,
+1714
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 801,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/H_by_Manuel_Sagredo.jpg",
+"original": [
+2560,
+1714
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 802,
+"package": "ubuntu-wallpapers-trusty",
+"path": "usr/share/backgrounds/Jelly_Fish_by_RaDu_GaLaN.jpg",
+"original": [
+2560,
+1714
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 804,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-alcazar-de-segovia.jpg",
+"original": [
+2560,
+1709
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 805,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-ayllon.jpg",
+"original": [
+2560,
+1709
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 806,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-ragusa-lbla.jpg",
+"original": [
+2560,
+1709
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 807,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-segesta.jpg",
+"original": [
+2560,
+1709
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 809,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-sunrise-at-the-eiffel-tower.jpg",
+"original": [
+2560,
+1707
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 810,
+"package": "xubuntu-community-wallpapers-focal",
+"path": "usr/share/xfce4/backdrops/Lighthouse_by_Dominik_Czernetzky.jpg",
+"original": [
+2560,
+1707
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 814,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/Empty_Space_by_Glenn_Rayat.jpg",
+"original": [
+2560,
+1702
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 815,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/salcantayperu_by_Life_Nomadic.jpg",
+"original": [
+2560,
+1701
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 816,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/Cairn_by_Sylvain_Naudin.jpg",
+"original": [
+2560,
+1700
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 820,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/Warm_grasses_by_dcsearle.t21.jpg",
+"original": [
+2560,
+1696
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 821,
+"package": "ubuntu-wallpapers-trusty",
+"path": "usr/share/backgrounds/Forever_by_Shady_S.jpg",
+"original": [
+2560,
+1695
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 822,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/radiant-sparkles.jpg",
+"original": [
+2629,
+1643
+],
+"size": [
+1248,
+2048
+]
+},
+{
+"id": 823,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/gardener-of-nature.jpg",
+"original": [
+2566,
+1603
+],
+"size": [
+1248,
+2048
+]
+},
+{
+"id": 832,
+"package": "mate-backgrounds",
+"path": "usr/share/backgrounds/mate/nature/LadyBird.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 836,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/BytheWater/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 837,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/ColdRipple/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 838,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/ColorfulCups/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 839,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/DarkestHour/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 841,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/EveningGlow/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 842,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/FallenLeaf/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 845,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/Kite/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 846,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/OneStandsOut/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 847,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/Path/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 848,
+"package": "plasma-workspace-wallpapers",
+"path": "usr/share/wallpapers/summer_1am/contents/images/2560x1600.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 849,
+"package": "ubuntu-gnome-wallpapers-trusty",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubuntu-gnome-path-to-heaven.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 852,
+"package": "ubuntu-gnome-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntu-gnome/weathercock.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 858,
+"package": "ubuntu-wallpapers-artful",
+"path": "usr/share/backgrounds/Sunrise_on_the_beach_by_Luca_Ciavatta.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 865,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/Cyclotron_by_cyclotron_beam.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 867,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/Grass_by_Jeremy_Hill.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 869,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/Mountains_by_JamesPickles.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 875,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/The_City_of_Polen_by_MilanVankovski.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 876,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/Thingvellir_by_pattersa.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 880,
+"package": "ubuntu-wallpapers-trusty",
+"path": "usr/share/backgrounds/Beach_by_Renato_Giordanelli.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 881,
+"package": "ubuntu-wallpapers-trusty",
+"path": "usr/share/backgrounds/Reflections_by_Trenton_Fox.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 883,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/Golden_leaves_by_Mauro_Campanelli.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 885,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/Night_Seascape_by_Davor_Dopar.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 886,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/Redes_de_hilo_by_Juan_Pablo_Lauriente.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 888,
+"package": "ubuntu-wallpapers-utopic",
+"path": "usr/share/backgrounds/xgu472hf2_by_lariliikala.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 890,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Cedar_Wax_Wing_by_Raymond_Lavoie.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 891,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Christmas_Lights_by_RaDu_GaLaN.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 893,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Oyster_Catcher_in_the_Rocks_by_Raymond_Lavoie.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 894,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Polka_Dots_and_Moonbeams_by_SirPecanGum.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 895,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Primavera_by_Vivian_Morales.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 896,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Tenerife_Roques_de_Anaga_by_Frederik_Schulz.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 898,
+"package": "ubuntu-wallpapers-vivid",
+"path": "usr/share/backgrounds/Traviny_by_Tomasino.cz.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 901,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Breaker_by_Lyle_Nel.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 902,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Hotel_by_sarcasmrules2011.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 903,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/beach2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 908,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/flying-bird2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 909,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/koala2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 911,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/morning-in-the-autumn2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 912,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/morning-in-the-coast-city2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 913,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/owl2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 917,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/snow-love2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 918,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/spring-ploughing2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 920,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/stone-dragon2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 921,
+"package": "ubuntukylin-wallpapers-artful",
+"path": "usr/share/backgrounds/sunflower2.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 922,
+"package": "ubuntukylin-wallpapers-cosmic",
+"path": "usr/share/backgrounds/the_yellow_river.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 923,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/bird-and-wall.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 927,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/colorful-beach.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 928,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/falling-leaves.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 929,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/guide-to-escape-from-earth.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 930,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/hemu-village.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 933,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/lotus.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 934,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/lugu-fishingboat.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 936,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/sapphire.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 937,
+"package": "ubuntukylin-wallpapers-saucy",
+"path": "usr/share/backgrounds/terrace-land.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 939,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/a-grass.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 940,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/after-rain.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 941,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/autumn.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 942,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/dragonfly.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 943,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/fall-forest.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 944,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/flower-lake.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 945,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/fresh-flower.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 946,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/gaohai-lake.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 948,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/green-lake.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 952,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/nearshore-waves.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 954,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/stone-forest.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 955,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/summer-field.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 956,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/summer-palace.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 958,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/tower.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 959,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/vault-of-heaven.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 960,
+"package": "ubuntukylin-wallpapers-trusty",
+"path": "usr/share/backgrounds/wetland.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 961,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/autumn-dusk.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 965,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/midnight-raster.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 966,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/morning-tune.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 967,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/myself.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 968,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/northern-riversouth.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 969,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/rising-sun.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 971,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/small-flowers.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 972,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/small-stones.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 978,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/the-rose.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 979,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/undermeaning.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 980,
+"package": "ubuntukylin-wallpapers-utopic",
+"path": "usr/share/backgrounds/where-paths-meet.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 981,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/a-dolls-house.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 983,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/corner-of-shangrila.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 984,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/erhai.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 985,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/half-green-half-sands.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 986,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/midsummer-flower.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 988,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/old-street.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 989,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/prince-hillside-wudang.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 990,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/resurrection.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 991,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/the-snow-crested.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 993,
+"package": "ubuntukylin-wallpapers-vivid",
+"path": "usr/share/backgrounds/wholehearted.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 994,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/blooming.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 995,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/blue-sea-and-blue-sky.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 996,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/ends-of-the-earth.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 997,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/folks-next-to-sea.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 998,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/ice-world.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 999,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/little-cat.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1000,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/night-in-town.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1001,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/pink-rose.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1002,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/prairie-after-rain.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1003,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/saibei-style.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1004,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/the-dan-gap.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1006,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/think-in-wild.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1007,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/where-to-go.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1008,
+"package": "ubuntukylin-wallpapers-wily",
+"path": "usr/share/backgrounds/worlds-greatest-barrier.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1009,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/autumn-scenery.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1010,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/autumn-woods.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1011,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/distant-mountain.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1012,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/golden-pebble-beach.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1013,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/harvest-time.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1014,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/interspersion.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1015,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/mountain-aer.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1016,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/parashorea-chinensis.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1017,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/reedy-grass.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1018,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/saibei-scenery.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1019,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/sights-southern-liaoning.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1020,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/time-deposit.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1021,
+"package": "ubuntukylin-wallpapers-xenial",
+"path": "usr/share/backgrounds/went-over.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1022,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Blooming-Sunflower.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1024,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Charm-of-the-Sea.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1027,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Fragrance.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1028,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Gift.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1030,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Lotus-Reflection.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1032,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Morning-on-the-Sea.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1033,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/New-Town-By-the-Shore.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1034,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Red-Leaves.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1035,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Summer-In-the-North.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1037,
+"package": "ubuntukylin-wallpapers-zesty",
+"path": "usr/share/backgrounds/sunset-wind.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1038,
+"package": "ubuntukylin-wallpapers-zesty",
+"path": "usr/share/backgrounds/tower-of-yellow-crane.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1039,
+"package": "ubuntukylin-wallpapers-zesty",
+"path": "usr/share/backgrounds/winter-in-the-bohai-sea.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1040,
+"package": "ubuntukylin-wallpapers-zesty",
+"path": "usr/share/backgrounds/yacht.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1043,
+"package": "ubuntustudio-wallpapers-focal",
+"path": "usr/share/backgrounds/ubuntustudio/2004_humble-house-luis_oscorima.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1045,
+"package": "ubuntustudio-wallpapers-legacy",
+"path": "usr/share/backgrounds/ubuntustudio/ubuntustudio-lense.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1046,
+"package": "ubuntustudio-wallpapers-legacy",
+"path": "usr/share/backgrounds/ubuntustudio/ubuntustudio-mixer.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1051,
+"package": "ubuntustudio-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntustudio/1604_DockWinter_JanuszGolab.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1052,
+"package": "ubuntustudio-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntustudio/1604_LifeInSlowMotion_PushkarDeshpande.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1058,
+"package": "xubuntu-community-wallpapers-focal",
+"path": "usr/share/xfce4/backdrops/Campos_de_Castilla_by_David_Arias_Gutierrez.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1059,
+"package": "xubuntu-community-wallpapers-focal",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Luna_Reichmann.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1060,
+"package": "xubuntu-community-wallpapers-focal",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Nesimi_Acarca.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1061,
+"package": "xubuntu-community-wallpapers-trusty",
+"path": "usr/share/xfce4/backdrops/balance.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1062,
+"package": "xubuntu-community-wallpapers-trusty",
+"path": "usr/share/xfce4/backdrops/bubbles.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1063,
+"package": "xubuntu-community-wallpapers-trusty",
+"path": "usr/share/xfce4/backdrops/cloudbreaker.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1064,
+"package": "xubuntu-community-wallpapers-trusty",
+"path": "usr/share/xfce4/backdrops/justrocks.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1065,
+"package": "xubuntu-community-wallpapers-trusty",
+"path": "usr/share/xfce4/backdrops/solitude.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1067,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Kinkaku_Ji_by_Elizabeth_K_Joseph.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1068,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Mountainous_View_by_Sven_Scheuermeier.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1069,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/My_Nut_by_bluesabreWife.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1070,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/The_Sky_Is_The_Limit_by_Kaushik_Panchal.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1071,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Untitled_0026_by_Mike_Sinko.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1072,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Untitled_0535_by_Mike_Sinko.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1073,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Untitled_7019_by_Mike_Sinko.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1074,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Aaron_Burden.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1075,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Untitled_by_Troy_Jarrell.jpg",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1076,
+"package": "xubuntu-community-wallpapers-xenial",
+"path": "usr/share/xfce4/backdrops/Yellow_Jacket_by_Manuel_Frei.png",
+"original": [
+2560,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1091,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/Nylon_Rainbow_by_Sam_Hewitt.jpg",
+"original": [
+2559,
+1600
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1094,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Tramonto_a_Scalea_by_Renatvs88.jpg",
+"original": [
+2446,
+1600
+],
+"size": [
+1312,
+2048
+]
+},
+{
+"id": 1095,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Sitting_Here,_Making_Fun_by_Philipp_Haegi.jpg",
+"original": [
+2409,
+1600
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 1096,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Mediterranean_Sea_by_simosx.jpg",
+"original": [
+2408,
+1600
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 1097,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Light_my_fire_evening_sun_by_Dariusz_Duma.jpg",
+"original": [
+2400,
+1600
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 1102,
+"package": "ubuntustudio-wallpapers-xenial",
+"path": "usr/share/backgrounds/ubuntustudio/1604_PlainWood_PushkarDeshpande.jpg",
+"original": [
+2560,
+1441
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1105,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/1_by_the5heepdev.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1107,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/raindrops_on_a_maple_leaf_by_markus_rossel.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1108,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/snowy_pines_above_planica_by_jan_makovecki.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1109,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/sochi_krasnaya_polyana_mountains_by_alexander_lyubavin.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1110,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/spirales_by_victor_mussard.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1111,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/trucioli_by_filippo_de_angeli.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1112,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/ubwp_2327_by_rigazilla.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1113,
+"package": "ubuntu-gnome-wallpapers-yakkety",
+"path": "usr/share/backgrounds/ubuntu-gnome/wall27-2016_by_k_alam1985.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1123,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/andrew-ridley-54228.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1124,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/gabriele-diwald-201135.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1125,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/johann-siemens-591.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1126,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/kristopher-roller-110203.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1127,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/matteo-botto-16023.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1128,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/nasa-53884.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1129,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/nattu-adnan-328570.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1130,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/sebastian-muller-52.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1131,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/stefan-stefancik-105374.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1132,
+"package": "ubuntu-mate-wallpapers-photos",
+"path": "usr/share/backgrounds/ubuntu-mate-photos/tommy-lisbin-189189.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1136,
+"package": "ubuntu-wallpapers-saucy",
+"path": "usr/share/backgrounds/Savannah_Lilian_Blot_by_a_Blot_on_the_landscape.jpg",
+"original": [
+2560,
+1440
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1138,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Flying-Sparrow.jpg",
+"original": [
+2389,
+1493
+],
+"size": [
+1248,
+2048
+]
+},
+{
+"id": 1139,
+"package": "ubuntukylin-wallpapers-yakkety",
+"path": "usr/share/backgrounds/Spring.jpg",
+"original": [
+2389,
+1493
+],
+"size": [
+1248,
+2048
+]
+},
+{
+"id": 1140,
+"package": "ubuntu-wallpapers-wily",
+"path": "usr/share/backgrounds/Tranquil_by_Pat_David.jpg",
+"original": [
+2133,
+1600
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 1141,
+"package": "ubuntu-mate-wallpapers-hirsute",
+"path": "usr/share/backgrounds/ubuntu-mate-hirsute/hu-chen-unsplash-baby-hippo-with-mother.jpg",
+"original": [
+2432,
+1368
+],
+"size": [
+1152,
+2048
+]
+},
+{
+"id": 1143,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/Gran_Canaria_by_ALF.jpg",
+"original": [
+2048,
+1536
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 1144,
+"package": "ubuntu-wallpapers-raring",
+"path": "usr/share/backgrounds/Brother_typewriter_by_awdean1.jpg",
+"original": [
+2048,
+1536
+],
+"size": [
+1536,
+2048
+]
+},
+{
+"id": 1145,
+"package": "ubuntu-wallpapers-xenial",
+"path": "usr/share/backgrounds/Night_lights_by_Alberto_Salvia_Novella.jpg",
+"original": [
+2144,
+1424
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 1148,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/Early_Morning_by_Robert_Katzki.jpg",
+"original": [
+2048,
+1365
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 1150,
+"package": "ubuntu-wallpapers-raring",
+"path": "usr/share/backgrounds/Last_breath\u2026_by_Francisco_Javier_Epinoza_P\u00e9rez.jpg",
+"original": [
+2048,
+1365
+],
+"size": [
+1344,
+2048
+]
+},
+{
+"id": 1156,
+"package": "ubuntu-wallpapers-raring",
+"path": "usr/share/backgrounds/La_Gomera_by_Alfonso_Aguirre_Arbex.jpg",
+"original": [
+2048,
+1280
+],
+"size": [
+1280,
+2048
+]
+},
+{
+"id": 1159,
+"package": "ubuntu-wallpapers-raring",
+"path": "usr/share/backgrounds/Blue_frost_by_ppaabblloo77.jpg",
+"original": [
+2048,
+1267
+],
+"size": [
+1248,
+2048
+]
+},
+{
+"id": 1161,
+"package": "ubuntu-wallpapers-quantal",
+"path": "usr/share/backgrounds/Roof_Tiles_by_Finn_Sturdy.jpg",
+"original": [
+2048,
+1237
+],
+"size": [
+1216,
+2048
+]
+},
+{
+"id": 1162,
+"package": "ubuntu-wallpapers-raring",
+"path": "usr/share/backgrounds/Landing_by_Nic_Dahlquist.jpg",
+"original": [
+2048,
+1152
+],
+"size": [
+1152,
+2048
+]
+}
+]

@@ -1,0 +1,10 @@
+# torch is installed separately by setup.sh (CPU-only build, no NVIDIA packages)
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5,<1.14
+pillow>=11.0
+matplotlib>=3.9
+flask>=3.0
+pypandoc_binary>=1.13
+python-docx>=1.1
+pytest>=8.0

@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StegoCert</title>
+<style>
+:root{--ink:#17211d;--soft:#5b6862;--line:#d3dbd6;--bg:#f3f6f4;--card:#fff;--ok:#0b6b4f;--no:#a33a1e;--ok2:#e0f0ea;--no2:#f8e6e0}
+@media(prefers-color-scheme:dark){:root{--ink:#e8efeb;--soft:#9fb0a8;--line:#33413b;--bg:#121815;--card:#1a221e;--ok:#5fcaa4;--no:#f0987c;--ok2:#17352b;--no2:#3b211a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:28px 20px 60px}h1{font-size:28px;margin:0}h2{font-size:18px;margin:0 0 14px}
+.sub{color:var(--soft);margin:4px 0 22px}.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--soft);padding:10px 14px;font:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ok);font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:22px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+label{display:block;font-size:14px;font-weight:600;margin:14px 0 5px}label:first-of-type{margin-top:0}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:76px;resize:vertical}.hint{font-size:13px;color:var(--soft);margin-top:4px}
+.go{width:100%;margin-top:18px;padding:11px;border:0;border-radius:7px;background:var(--ok);color:var(--card);font:inherit;font-weight:600;cursor:pointer}
+.go:disabled{opacity:.55;cursor:wait}:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.verdict{border-radius:8px;padding:14px 16px;margin-bottom:18px}.yes{background:var(--ok2)}.nope{background:var(--no2)}
+.verdict b{display:block;font-size:22px}.yes b{color:var(--ok)}.nope b{color:var(--no)}
+.bars{display:grid;gap:5px;margin:8px 0 18px}.row{display:grid;grid-template-columns:70px 1fr 52px;gap:10px;align-items:center;font-size:14px;font-variant-numeric:tabular-nums}
+.track{height:13px;background:var(--bg);border-radius:3px;overflow:hidden}.fill{height:100%;min-width:2px;background:var(--no)}.in .fill{background:var(--ok)}
+.pics{display:flex;gap:14px;flex-wrap:wrap}.pics figure{margin:0}.pics img{width:220px;max-width:100%;border-radius:6px;display:block}
+figcaption{font-size:13px;color:var(--soft);margin-top:4px}a.dl{color:var(--ok);font-weight:600;margin-right:16px}
+.msg{font-size:18px;white-space:pre-wrap;overflow-wrap:anywhere}.err{color:var(--no)}[hidden]{display:none!important}
+</style>
+<main><h1>StegoCert</h1><p class="sub">Know whether a hidden message will survive before you send it.</p>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="a">Certify and hide</button><button role="tab" aria-selected="false" data-t="b">Send and reveal</button></div>
+<section id="a" class="grid"><form class="card" id="fa">
+<label for="i1">Cover image</label><input id="i1" name="image" type="file" accept="image/*" required><div class="hint">Cropped to a square and resized to 256 × 256.</div>
+<label for="m1">Message</label><textarea id="m1" name="message"></textarea><div class="hint"><span id="cnt">0</span> of {{max_bytes}} bytes at most. Leave empty to measure the image only.</div>
+<label for="k1">Passphrase</label><input id="k1" name="key" required autocomplete="off"><div class="hint">Scrambles the message but does not encrypt it.</div>
+<label for="c1">Channel it must survive</label><select id="c1" name="channel">{% for k,v in channels.items() %}<option value="{{k}}" {{'selected' if k=='envelope'}}>{{v}}</option>{% endfor %}</select>
+<label for="r1">Accepted loss rate</label><select id="r1" name="alpha"><option value="0.05">5%</option><option value="0.1" selected>10%</option><option value="0.2">20%</option></select>
+<label for="g1">Guarantee</label><select id="g1" name="kind"><option value="strict">Strict: loss among certified messages</option><option value="marginal">Average: loss among all attempts</option></select>
+<button class="go">Certify</button></form><div class="card" id="ra" aria-live="polite"><p class="sub">The certificate appears here.</p></div></section>
+<section id="b" class="grid" hidden><form class="card" id="fb">
+<label for="i2">Image</label><input id="i2" name="image" type="file" accept="image/*" required>
+<label for="c2">Emulated channel</label><select id="c2" name="channel">{% for k,v in send.items() %}<option value="{{k}}">{{v}}</option>{% endfor %}</select>
+<button class="go" type="button" id="snd">Send through channel</button>
+<label for="k2" style="margin-top:26px">Passphrase</label><input id="k2" name="key" autocomplete="off"><button class="go">Reveal message</button></form>
+<div class="card" id="rb" aria-live="polite"><p class="sub">The received image or the message appears here.</p></div></section></main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>{const d=document.createElement('div');d.textContent=s;return d.innerHTML};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>{x.setAttribute('aria-selected',x===b);$('#'+x.dataset.t).hidden=x!==b})});
+$('#m1').oninput=e=>$('#cnt').textContent=new TextEncoder().encode(e.target.value).length;
+async function call(url,fd,btn,out){const t=btn.textContent;btn.disabled=true;btn.textContent='Working…';
+ try{const r=await fetch(url,{method:'POST',body:fd}),j=await r.json();if(!r.ok)throw Error(j.error||'Something went wrong.');return j}
+ catch(e){out.innerHTML=`<p class="err">${esc(e.message)}</p>`}finally{btn.disabled=false;btn.textContent=t}}
+$('#fa').onsubmit=async e=>{e.preventDefault();const j=await call('/api/certify',new FormData(e.target),e.target.querySelector('.go'),$('#ra'));if(!j)return;
+ const c=j.certificate,n=c.certified_recoverable_payload_bytes,good=n>0&&(c.message_fits||!c.message_bytes);
+ const head=n==0?'Refused':c.message_bytes&&!c.message_fits?`Too long: ${c.message_bytes} bytes, ${n} certified`:`${n} bytes certified`;
+ $('#ra').innerHTML=`<div class="verdict ${good?'yes':'nope'}"><b>${head}</b>${esc(c.statement)}</div><h2>Estimated chance of losing each size</h2><div class="bars">${c.payload_sizes.map((p,i)=>`<div class="row ${p<=n?'in':''}"><span>${p} bytes</span><div class="track"><div class="fill" style="width:${c.estimated_loss[i]*100}%"></div></div><span>${(c.estimated_loss[i]*100).toFixed(1)}%</span></div>`).join('')}</div>`+
+ (j.stego?`<div class="pics"><figure><img src="${j.stego}" alt="Image carrying the hidden message"><figcaption>PSNR ${c.psnr_db} dB, SSIM ${c.ssim}</figcaption></figure></div><p><a class="dl" download="stego.png" href="${j.stego}">Download image (PNG)</a><a class="dl" download="certificate.json" href="data:application/json,${encodeURIComponent(JSON.stringify(c,null,1))}">Download certificate</a></p>`:'')+
+ `<p class="hint">Based on ${c.n} calibration images and emulated channels. A certificate covers recovery only; it says nothing about whether the hidden message can be detected.</p>`};
+$('#snd').onclick=async e=>{if(!$('#fb').reportValidity())return;const j=await call('/api/send',new FormData($('#fb')),e.target,$('#rb'));if(!j)return;
+ $('#rb').innerHTML=`<h2>As received</h2><div class="pics"><figure><img src="${j.image}" alt="Image after the channel"></figure></div><p><a class="dl" download="received.png" href="${j.image}">Download received image</a></p><p class="hint">Now used for “Reveal message”.</p>`;
+ const f=new File([await (await fetch(j.image)).blob()],'received.png',{type:'image/png'}),d=new DataTransfer();d.items.add(f);$('#i2').files=d.files};
+$('#fb').onsubmit=async e=>{e.preventDefault();const j=await call('/api/reveal',new FormData(e.target),e.submitter,$('#rb'));if(!j)return;
+ $('#rb').innerHTML=j.message===null?'<div class="verdict nope"><b>No message found</b>The passphrase is wrong, the image carries nothing, or the message was destroyed on the way.</div>':`<div class="verdict yes"><b>Message recovered</b></div><p class="msg">${esc(j.message)}</p>`};
+</script></html>

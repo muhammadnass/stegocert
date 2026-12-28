@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "StegoCert app", "type": "debugpy", "request": "launch", "module": "stegocert", "args": ["app"], "cwd": "${workspaceFolder}"},
+    {"name": "Rebuild manuscript", "type": "debugpy", "request": "launch", "module": "manuscript.build", "cwd": "${workspaceFolder}"}
+  ]
+}

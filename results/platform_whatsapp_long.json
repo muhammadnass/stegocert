@@ -1,0 +1,36 @@
+{
+ "photos": 200,
+ "sent": 200,
+ "files_received": 200,
+ "received": 199,
+ "lost": 0,
+ "loss_rate": 0.0,
+ "ci95": [
+  0.0,
+  0.018366327694415267
+ ],
+ "mean_bytes": 56.0,
+ "symbol_error": 0.0210498046875,
+ "symbol_error_max": 0.111328125,
+ "formats": {
+  "JPEG 256x256": 200
+ },
+ "alpha": 0.1,
+ "kind": "strict",
+ "channel": "jpeg",
+ "lost_files": [],
+ "platform": "WhatsApp Web (business account) in Chrome on Ubuntu",
+ "date": "2026-12-26",
+ "jpeg_quality": 92,
+ "subsampling": "4:2:0",
+ "quality_setting": "default",
+ "not_received": 1,
+ "not_received_files": [
+  "send_000.png"
+ ],
+ "worst_case_ci95": [
+  0.00012658102786701825,
+  0.02754189845720562
+ ],
+ "note": "First attempt to send all 200 at once did not display completely; deleted and resent in two groups of 100 before any image was decoded. send_000.png was not in the first download and the group had been deleted from the chat."
+}

@@ -1,0 +1,27 @@
+{
+ "photos": 200,
+ "sent": 194,
+ "files_received": 194,
+ "received": 194,
+ "lost": 0,
+ "loss_rate": 0.0,
+ "ci95": [
+  0.0,
+  0.018835200849895994
+ ],
+ "mean_bytes": 10.371134020618557,
+ "symbol_error": 0.019027867268041235,
+ "symbol_error_max": 0.0810546875,
+ "formats": {
+  "JPEG 256x256": 194
+ },
+ "alpha": 0.1,
+ "kind": "strict",
+ "channel": "envelope",
+ "lost_files": [],
+ "platform": "WhatsApp Web (business account) in Chrome on Ubuntu",
+ "date": "2026-12-26",
+ "jpeg_quality": 92,
+ "subsampling": "4:2:0",
+ "quality_setting": "default; the HD option was shown but not available"
+}
