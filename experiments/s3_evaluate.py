@@ -58,6 +58,35 @@ def fit(d, target, columns=None):
     return Recoverability(columns).fit(feats_for(d, "predictor", target), fail_for(d, "predictor", target))
 
 
+def repeated_calibration(s, y, cand, n_cal, alpha=0.10, reps=10000):
+    """Direct test of what the two guarantees promise.
+
+    The pool is treated as the whole population and calibration sets are drawn from it with replacement,
+    so the risk of each calibrated threshold is known exactly instead of being estimated on a test half.
+    """
+    f, n = envelope(y), len(y)
+    rng = np.random.default_rng([SEED, 77])
+    risk = {}                                                 # threshold -> (marginal risk, strict risk)
+
+    def true_risk(cert):
+        if cert.threshold not in risk:
+            j = cert.index(s)
+            lost = loss_at(f, j)
+            risk[cert.threshold] = (lost.mean(), lost[j > 0].mean() if (j > 0).any() else 0.0)
+        return risk[cert.threshold]
+
+    marginal, strict, refused = [], [], 0
+    for _ in range(reps):
+        c = rng.integers(0, n, n_cal)
+        marginal.append(true_risk(calibrate_marginal(s[c], y[c], alpha))[0])
+        cert = calibrate_strict(s[c], y[c], alpha, DELTA, cand)
+        refused += cert.threshold < 0
+        strict.append(true_risk(cert)[1])
+    k = int(np.sum(np.array(strict) > alpha))
+    return dict(reps=reps, n_cal=n_cal, marginal_mean_risk=float(np.mean(marginal)), marginal_se=float(np.std(marginal) / reps**0.5),
+                strict_mean_risk=float(np.mean(strict)), strict_violations=k, strict_violation_share=k / reps, refused=refused / reps)
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--splits", type=int, default=500)
@@ -101,6 +130,11 @@ def main():
                         rows[k].append(summary(j, y[e]))
                 res["main"][t][str(al)] = {k: aggregate(v) for k, v in rows.items()}
 
+        # E2b: the guarantees tested directly, with exactly known risks
+        res["repeated_calibration"] = {t: repeated_calibration(S["pool", t], Y["pool", t], candidate_thresholds(S["predictor", t]), half)
+                                       for t in TARGETS}
+        print(codec, res["repeated_calibration"], flush=True)
+
         # E3: certify for one channel, send through another
         res["shift_channel"] = {}
         for t in TARGETS:
@@ -108,11 +142,11 @@ def main():
             for c in ALL:
                 yc = d["pool_fail"][:, ALL.index(c)]
                 row[c] = aggregate([summary(calibrate_marginal(S["pool", t][p[:half]], Y["pool", t][p[:half]], 0.10)
-                                            .index(S["pool", t][p[half:]]), yc[p[half:]]) for p in perms[:200]])
+                                            .index(S["pool", t][p[half:]]), yc[p[half:]]) for p in perms])
             res["shift_channel"][t] = row
 
         # E4: calibrate on ImageNet, test on BSDS500
-        res["shift_images"] = {t: {k: aggregate([summary(f(p).index(S["shift", t]), Y["shift", t]) for p in perms[:200]])
+        res["shift_images"] = {t: {k: aggregate([summary(f(p).index(S["shift", t]), Y["shift", t]) for p in perms])
                                    for k, f in (("marginal", lambda p: calibrate_marginal(S["pool", t][p[:half]], Y["pool", t][p[:half]], 0.10)),
                                                 ("strict", lambda p: calibrate_strict(S["pool", t][p[:half]], Y["pool", t][p[:half]], 0.10, DELTA,
                                                                                       candidate_thresholds(S["predictor", t]))))}

@@ -122,18 +122,28 @@ def fig_shift(N):
 
 
 def fig_calibration(N):
-    fig, axs = plt.subplots(1, 2, figsize=(W, 2.35), layout="constrained")
-    n = [int(k) for k in N["calibration_size"]]
+    """Each certificate is judged by the loss it controls: solid = controlled, dashed = not controlled."""
+    fig, axs = plt.subplots(1, 3, figsize=(W, 2.5), layout="constrained")
+    size = N["calibration_size"]
     for k in ("marginal", "strict"):
         lab, m, c = METHOD[k]
-        g = [N["calibration_size"][str(i)][k] for i in n]
-        axs[0].fill_between(n, [x["lost_issued"]["lo"] for x in g], [x["lost_issued"]["hi"] for x in g], color=c, alpha=0.15, lw=0)
-        axs[0].plot(n, [x["lost_issued"]["mean"] for x in g], color=c, marker=m, ms=5, label=lab)
-        axs[1].plot(n, [x["delivered"]["mean"] for x in g], color=c, marker=m, ms=5, label=lab)
-    axs[0].axhline(0.1, color="#333", lw=0.9, ls=":")
-    axs[0].set(xlabel="Calibration images", ylabel="Share of issued messages lost", title="a  Risk")
-    axs[1].set(xlabel="Calibration images", ylabel="Bytes delivered per image", title="b  Usefulness", ylim=(0, None))
-    fig.legend(*axs[1].get_legend_handles_labels(), loc="outside lower center", ncols=2)
+        n = [int(i) for i in size if k == "marginal" or size[i][k]["issued"]["mean"] > 0]
+        for ax, metric, controls in ((axs[0], "lost", "marginal"), (axs[1], "lost_issued", "strict"), (axs[2], "delivered", None)):
+            g = [size[str(i)][k][metric] for i in n]
+            own = controls in (k, None)
+            if controls:
+                ax.fill_between(n, [100 * x["lo"] for x in g], [100 * x["hi"] for x in g], color=c, alpha=0.18 if own else 0.07, lw=0)
+            ax.plot(n, [(100 if controls else 1) * x["mean"] for x in g], color=c, marker=m, ms=5, ls="-" if own else (0, (4, 2)),
+                    mfc=c if own else "white", label=lab)
+    for ax in axs[:2]:
+        ax.axhline(10, color="#333", lw=0.9, ls=":")
+        ax.set_ylim(0, 27)
+    axs[0].set(ylabel="Lost, % of attempts", title="a  Marginal loss")
+    axs[1].set(ylabel="Lost, % of issued", title="b  Strict loss")
+    axs[2].set(ylabel="Bytes delivered per image", title="c  Utility", ylim=(0, None))
+    for ax in axs:
+        ax.set(xlabel="Calibration images", xticks=(20, 100, 200, 300), xlim=(5, 315))
+    fig.legend(*axs[2].get_legend_handles_labels(), loc="outside lower center", ncols=2)
     save(fig, "fig6_calibration_size")
 
 

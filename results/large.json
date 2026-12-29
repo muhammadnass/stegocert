@@ -96,6 +96,62 @@
    },
    "share_of_splits_above_alpha": 0.0
   },
+  "uncalibrated": {
+   "lost": {
+    "mean": 0.02829545454545454,
+    "lo": 0.017045454545454544,
+    "hi": 0.03977272727272727
+   },
+   "lost_issued": {
+    "mean": 0.02829545454545454,
+    "lo": 0.017045454545454544,
+    "hi": 0.03977272727272727
+   },
+   "issued": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "bytes": {
+    "mean": 1688.2703636363638,
+    "lo": 1648.6227272727274,
+    "hi": 1727.4545454545455
+   },
+   "delivered": {
+    "mean": 1640.958,
+    "lo": 1593.8636363636365,
+    "hi": 1684.9363636363637
+   },
+   "share_of_splits_above_alpha": 0.0
+  },
+  "global": {
+   "lost": {
+    "mean": 0.07655681818181818,
+    "lo": 0.045454545454545456,
+    "hi": 0.10227272727272728
+   },
+   "lost_issued": {
+    "mean": 0.07655681818181818,
+    "lo": 0.045454545454545456,
+    "hi": 0.10227272727272728
+   },
+   "issued": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "bytes": {
+    "mean": 1895.264,
+    "lo": 1536.0,
+    "hi": 2000.0
+   },
+   "delivered": {
+    "mean": 1745.9174545454546,
+    "lo": 1448.7272727272727,
+    "hi": 1863.6363636363637
+   },
+   "share_of_splits_above_alpha": 0.086
+  },
   "marginal": {
    "lost": {
     "mean": 0.07843181818181819,
@@ -181,5 +237,15 @@
    "share_of_splits_above_alpha": 0.0
   }
  },
- "strict_threshold": 0.3
+ "strict_threshold": 0.3,
+ "repeated_calibration": {
+  "reps": 10000,
+  "n_cal": 175,
+  "marginal_mean_risk": 0.07696495726495728,
+  "marginal_se": 6.458057865330178e-05,
+  "strict_mean_risk": 0.04767749694749695,
+  "strict_violations": 0,
+  "strict_violation_share": 0.0,
+  "refused": 0.0
+ }
 }

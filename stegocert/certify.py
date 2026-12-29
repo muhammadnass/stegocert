@@ -8,7 +8,8 @@ non-decreasing in j. A threshold t gives the policy
 marginal certificate   P(issued and lost) <= alpha                 [conformal risk control]
 strict certificate     P(lost | issued) <= alpha, with confidence 1-delta over calibration
                                                                     [binomial tests + Holm]
-Both use the envelope of the failures, so they cover the certified size and every smaller one.
+Both use the envelope of the failures, so they cover the certified size and every smaller size
+on the ladder. Messages of other lengths are padded to the next size on the ladder before embedding.
 """
 from dataclasses import asdict, dataclass
 
